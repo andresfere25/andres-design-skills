@@ -1,0 +1,29 @@
+{
+  "name": "andres-design-skills",
+  "version": "1.0.0",
+  "description": "Personal design skills collection for Claude Code — UI/UX, brand, visual design",
+  "author": "andresfere25",
+  "skills": [
+    "skills/brandkit",
+    "skills/ckm-banner-design",
+    "skills/ckm-brand",
+    "skills/ckm-design",
+    "skills/ckm-design-system",
+    "skills/ckm-slides",
+    "skills/ckm-ui-styling",
+    "skills/design-taste-frontend",
+    "skills/emil-design-eng",
+    "skills/full-output-enforcement",
+    "skills/gpt-taste",
+    "skills/high-end-visual-design",
+    "skills/image-to-code",
+    "skills/imagegen-frontend-mobile",
+    "skills/imagegen-frontend-web",
+    "skills/impeccable",
+    "skills/industrial-brutalist-ui",
+    "skills/minimalist-ui",
+    "skills/redesign-existing-projects",
+    "skills/stitch-design-taste",
+    "skills/ui-ux-pro-max"
+  ]
+}
